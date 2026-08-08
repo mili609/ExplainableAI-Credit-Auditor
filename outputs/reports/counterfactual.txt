@@ -1,0 +1,13 @@
+COUNTERFACTUAL EXPLANATION
+==========================
+
+Original prediction: REJECTED
+Original good-risk probability: 46.67%
+
+A counterfactual was found.
+Feature: duration
+Original value: 15.0
+Counterfactual value: 8
+New good-risk probability: 51.67%
+
+This is a model-based counterfactual and does not guarantee real-world approval.

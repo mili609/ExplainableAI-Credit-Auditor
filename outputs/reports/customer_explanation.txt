@@ -1,0 +1,15 @@
+CUSTOMER-FACING EXPLANATION
+============================
+
+Application prediction: NOT APPROVED
+Good-risk probability: 46.67%
+
+Main factors:
+- status_1: worked against the prediction
+- duration: supported the prediction
+- installment_rate: supported the prediction
+- status_4: worked against the prediction
+- amount: supported the prediction
+- age: worked against the prediction
+
+Important: this is a model-based explanation and does not guarantee real-world loan approval.
